@@ -9,7 +9,7 @@ https://linktr.ee/ivantalucci
 Code and analysis pipelines supporting published research will be added here
 as papers are released.
 
-## What's here now
+## What's new 
 - (placeholder — to be updated with published-work code)
 
 ## Links
@@ -17,5 +17,5 @@ as papers are released.
 - Lab Notebook app: https://ivantalucci-007.github.io/Talucci-Lab/
 
 ## Notes
-- Code only. No data or results tables are published.
+- Code only. No data or results tables are published here.
 
