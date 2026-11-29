@@ -14,7 +14,7 @@ as papers are released.
 
 ## Links
 - Private repo: https://github.com/ivantalucci-007/Talucci-Lab
-- Lab Notebook app, hosted on GitHub Pages: https://ivantalucci-007.github.io/Talucci-Lab/
+- Lab Notebook app, hosted by GitHub Pages: https://ivantalucci-007.github.io/Talucci-Lab/
 
 ## Notes
 - Code only. No data or results tables are published here.
