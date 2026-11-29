@@ -1,6 +1,6 @@
 # Talucci-Lab.io
 
-My Science — Ivan Talucci
+My Science 
 
 https://linktr.ee/ivantalucci
 
