@@ -19,3 +19,7 @@ as papers are released.
 ## Notes
 - Code only. No data or results tables are published here.
 
+## License
+
+MIT — see [LICENSE](LICENSE).
+
